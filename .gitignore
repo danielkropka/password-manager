@@ -1,0 +1,10 @@
+/bin/
+/obj/
+/Library/Database.cs
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+*.db
+*.cache
+*.csproj
