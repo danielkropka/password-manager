@@ -29,13 +29,13 @@
     <AppXManifest Include="D:\Github\Portfolio\Password Manager\Password Manager\bin\x86\Debug\net8.0-windows10.0.19041.0\win-x86\AppxManifest.xml">
       <PackagePath>AppxManifest.xml</PackagePath>
       <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
-      <Modified>2024-11-21T16:58:09.772</Modified>
+      <Modified>2024-11-26T07:20:48.432</Modified>
     </AppXManifest>
   </ItemGroup>
   <ItemGroup>
     <AppxPackagedFile Include="D:\Github\Portfolio\Password Manager\Password Manager\bin\x86\Debug\net8.0-windows10.0.19041.0\win-x86\resources.pri">
       <PackagePath>resources.pri</PackagePath>
-      <Modified>2024-11-21T16:58:09.479</Modified>
+      <Modified>2024-11-24T19:07:33.292</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="D:\Github\Portfolio\Password Manager\Password Manager\bin\x86\Debug\net8.0-windows10.0.19041.0\win-x86\Password Manager.runtimeconfig.json">
       <PackagePath>Password Manager.runtimeconfig.json</PackagePath>
@@ -43,11 +43,11 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="D:\Github\Portfolio\Password Manager\Password Manager\bin\x86\Debug\net8.0-windows10.0.19041.0\win-x86\Password Manager.dll">
       <PackagePath>Password Manager.dll</PackagePath>
-      <Modified>2024-11-21T16:58:09.128</Modified>
+      <Modified>2024-11-26T07:20:47.945</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="D:\Github\Portfolio\Password Manager\Password Manager\obj\x86\Debug\net8.0-windows10.0.19041.0\win-x86\apphost.exe">
       <PackagePath>Password Manager.exe</PackagePath>
-      <Modified>2024-11-21T16:58:09.178</Modified>
+      <Modified>2024-11-26T07:20:47.989</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\danie\.nuget\packages\microsoft.web.webview2\1.0.2651.64\runtimes\win-x86\native\WebView2Loader.dll">
       <PackagePath>runtimes\win-x86\native\WebView2Loader.dll</PackagePath>
